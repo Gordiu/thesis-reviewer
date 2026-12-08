@@ -1,0 +1,26 @@
+{
+  "name": "thesis-reviewer",
+  "version": "0.9.0",
+  "description": "Reviews undergraduate theses, dissertations and capstone papers in any language and under the citation/formatting standard of any country (ABNT, APA, Chicago, MLA, Harvard, IEEE, Vancouver, ISO 690 and national adoptions): mock examination board, references, formatting, coherence, writing, integrity, abstract, version comparison and defense practice.",
+  "author": {
+    "name": "Thiago Rodrigues Machado",
+    "url": "https://github.com/Gordiu"
+  },
+  "homepage": "https://github.com/Gordiu/thesis-reviewer",
+  "repository": "https://github.com/Gordiu/thesis-reviewer",
+  "keywords": [
+    "thesis",
+    "tcc",
+    "dissertation",
+    "abnt",
+    "apa",
+    "chicago",
+    "mla",
+    "ieee",
+    "vancouver",
+    "iso-690",
+    "citations",
+    "academic-writing"
+  ],
+  "license": "CC-BY-NC-4.0"
+}

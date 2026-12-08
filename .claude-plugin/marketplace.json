@@ -1,0 +1,13 @@
+{
+  "name": "thesis-reviewer",
+  "owner": { "name": "Thiago Rodrigues Machado", "url": "https://github.com/Gordiu" },
+  "metadata": { "description": "Thesis and dissertation reviewer for any language and citation standard." },
+  "plugins": [
+    {
+      "name": "thesis-reviewer",
+      "source": "./",
+      "description": "Reviews theses and dissertations in any language and under any country's standard (ABNT, APA, Chicago, MLA, Harvard, IEEE, Vancouver, ISO 690).",
+      "license": "CC-BY-NC-4.0"
+    }
+  ]
+}
